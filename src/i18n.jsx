@@ -18,7 +18,7 @@ const translations = {
     // Hero
     hero_date: '13. August 2027',
     hero_location: 'Gut Hermannsberg, Bayern',
-    hero_dresscode: 'Dresscode: Festlich-Elegant',
+    hero_dresscode: 'Dresscode: Festliche Abendgarderobe',
     hero_scroll: 'Nach unten scrollen',
     hero_then_label: 'Damals',
     hero_now_label: 'Heute',
@@ -111,6 +111,7 @@ const translations = {
     gifts_wishlist: 'Wunschliste',
     gifts_wishlist_text: 'Eine kleine Liste mit Ideen haben wir für euch zusammengestellt.',
     gifts_iban_label: 'Überweisung an unsere IBAN',
+    gifts_iban_holder: 'Kontoinhaber: Daniel Köthe',
     gifts_iban_copy: 'IBAN kopieren',
     gifts_iban_copied: 'Kopiert!',
 
@@ -143,7 +144,7 @@ const translations = {
     faq_4_q: 'Darf ich eine Begleitperson oder Kinder mitbringen?',
     faq_4_a: 'Bitte bringt nur die Personen und Kinder mit, die explizit auf den Einladungen genannt wurden. Begleitpersonen darüber hinaus sind nur mit Rücksprache möglich. Bei Unstimmigkeiten meldet euch gerne bei unseren Trauzeugen.',
     faq_5_q: 'Was ist der Dresscode?',
-    faq_5_a: 'Der Dresscode ist der Richtwert, nach dem ihr euch kleiden solltet. Er ist elegant-festlich. Kleider und Anzüge in gedämpften Farben sind willkommen.',
+    faq_5_a: 'Der Dresscode ist der Richtwert, nach dem ihr euch kleiden solltet: festliche Abendgarderobe. Bodenlange Kleider und Anzüge in Grün- und Blautönen sind willkommen.',
     faq_6_q: 'Darf ich eine Einlage vorbereiten?',
     faq_6_a: 'Wir freuen uns natürlich über jeden, der uns mit einer Einlage eine Freude machen möchte (sofern der zeitliche Rahmen dies zulässt). Bitte wendet euch dazu an unsere Trauzeugen (siehe unten). Diese werden das Programm koordinieren, mit uns abstimmen und euch ggf. bei der Vorbereitung unterstützen.',
     faq_7_q: 'Bis wann muss man sich an- bzw. abmelden?',
@@ -164,7 +165,7 @@ const translations = {
     // Dresscode
     dresscode_title: 'Dresscode',
     dresscode_label: 'Was ihr anziehen könnt',
-    dresscode_intro: 'Wir wünschen uns festlich-elegante Kleidung. Lange Kleider und Anzüge in gedeckten Grün- und Blautönen sind willkommen. (Farben zur Orientierung siehe unten)\n\nBitte kein Weiß, das gehört ganz der Braut. Von lässiger Kleidung bitten wir ebenfalls abzusehen.',
+    dresscode_intro: 'Wir wünschen uns festliche Abendgarderobe. Bodenlange Kleider und Anzüge sind erwünscht. Grün- und Blautöne sind willkommen. (Farben zur Orientierung siehe unten)\n\nBitte kein Weiß, das gehört ganz der Braut. Von lässiger Kleidung bitten wir ebenfalls abzusehen.',
     dresscode_palette_label: 'Unsere Farbpalette',
     dresscode_color_label: 'Farbe',
     dresscode_img_alt: 'Dresscode-Inspiration',
@@ -236,7 +237,7 @@ const translations = {
 
     hero_date: 'August 13, 2027',
     hero_location: 'Gut Hermannsberg, Bavaria',
-    hero_dresscode: 'Dress Code: Formal Elegant',
+    hero_dresscode: 'Dress Code: Formal Evening Attire',
     hero_scroll: 'Scroll down',
     hero_then_label: 'Then',
     hero_now_label: 'Now',
@@ -326,6 +327,7 @@ const translations = {
     gifts_wishlist: 'Wish List',
     gifts_wishlist_text: 'We have put together a small list of ideas for you.',
     gifts_iban_label: 'Bank Transfer',
+    gifts_iban_holder: 'Account holder: Daniel Köthe',
     gifts_iban_copy: 'Copy IBAN',
     gifts_iban_copied: 'Copied!',
 
@@ -356,7 +358,7 @@ const translations = {
     faq_4_q: 'Can I bring a plus one or children?',
     faq_4_a: 'Please only bring those people and children who are explicitly named on your invitation. Additional guests beyond that are only possible after prior arrangement with us. If you have any questions, please get in touch with our best man or maid of honor.',
     faq_5_q: 'What is the dress code?',
-    faq_5_a: 'The dress code is a guideline for how to dress. It is formal elegant. Dresses and suits in muted tones are very welcome.',
+    faq_5_a: 'The dress code is a guideline for how to dress: formal evening attire. Floor-length dresses and suits in shades of green and blue are welcome.',
     faq_6_q: 'Can I prepare a performance?',
     faq_6_a: 'We would of course love for anyone who wants to surprise us with a performance to do so (time permitting). Please get in touch with our best man or maid of honor (see below), who will coordinate the programme, align with us, and help you prepare if needed.',
     faq_7_q: 'When is the RSVP deadline?',
@@ -376,7 +378,7 @@ const translations = {
     // Dresscode
     dresscode_title: 'Dress Code',
     dresscode_label: 'What to wear',
-    dresscode_intro: 'We kindly ask for formal elegant attire. Long dresses and suits in muted greens and blues are very welcome. (See the colour palette below for reference)\n\nPlease no white — that belongs to the bride — and casual clothing is not appreciated.',
+    dresscode_intro: 'We kindly ask for formal evening attire. Floor-length dresses and suits are welcome. Shades of green and blue are welcome too. (See the colour palette below for reference)\n\nPlease no white — that belongs to the bride — and casual clothing is not appreciated.',
     dresscode_palette_label: 'Our color palette',
     dresscode_color_label: 'Color',
     dresscode_img_alt: 'Dress code inspiration',
