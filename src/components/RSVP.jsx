@@ -331,11 +331,13 @@ export default function RSVP() {
                     {form.bringingCake && (
                       <div className="mt-4">
                         <label htmlFor="rsvp-cake-type" className="block text-xs tracking-widest uppercase text-navy/60 mb-1.5">
-                          {t('rsvp_cake_type')}
+                          {t('rsvp_cake_type')} <span className="text-blue-accent" aria-label={t('rsvp_required')}>*</span>
                         </label>
                         <input
                           id="rsvp-cake-type"
                           type="text"
+                          required
+                          aria-required="true"
                           value={form.cakeType}
                           onChange={e => set('cakeType', e.target.value)}
                           placeholder={t('rsvp_cake_placeholder')}
@@ -374,7 +376,7 @@ export default function RSVP() {
 
           <button
             type="submit"
-            disabled={status === 'submitting' || !form.name || !form.email || !form.attending}
+            disabled={status === 'submitting' || !form.name || !form.email || !form.attending || (form.bringingCake && !form.cakeType.trim())}
             className="w-full bg-navy text-cream py-4 text-sm tracking-widest uppercase hover:bg-navy/80 transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-accent disabled:opacity-40 disabled:cursor-not-allowed"
           >
             {status === 'submitting' ? t('rsvp_submitting') : t('rsvp_submit')}
