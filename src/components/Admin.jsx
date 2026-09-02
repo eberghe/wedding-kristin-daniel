@@ -384,7 +384,12 @@ export default function Admin() {
   const handleLogout = () => { sessionStorage.removeItem('weddingAdmin'); setAuthed(false) }
 
   const handleDeleteRsvp = async (id) => {
-    await supabase.from('rsvp_responses').delete().eq('id', id)
+    const { data: deleted, error } = await supabase.from('rsvp_responses').delete().eq('id', id).select()
+    if (error || !deleted?.length) {
+      console.error(error || 'Delete blocked (0 rows affected) — check RLS delete policy on rsvp_responses.')
+      alert('Löschen fehlgeschlagen. Bitte später erneut versuchen.')
+      return
+    }
     setData(prev => prev.filter(r => r.id !== id))
   }
 
