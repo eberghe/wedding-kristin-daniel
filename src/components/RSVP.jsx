@@ -257,11 +257,13 @@ export default function RSVP() {
                 <div key={i} className="mb-5 grid sm:grid-cols-2 gap-4">
                   <div>
                     <label htmlFor={`guest-name-${i}`} className="block text-xs tracking-widest uppercase text-navy/60 mb-1.5">
-                      {t('rsvp_guest_name')} {i + 1}
+                      {t('rsvp_guest_name')} {i + 1} <span className="text-blue-accent" aria-label={t('rsvp_required')}>*</span>
                     </label>
                     <input
                       id={`guest-name-${i}`}
                       type="text"
+                      required
+                      aria-required="true"
                       value={name}
                       onChange={e => handleGuestName(i, e.target.value)}
                       className="w-full border border-navy/20 bg-white px-4 py-3 text-navy text-sm placeholder:text-navy/30 focus:border-blue-accent focus:outline-none transition-colors"
@@ -269,11 +271,13 @@ export default function RSVP() {
                   </div>
                   <div>
                     <label htmlFor={`guest-email-${i}`} className="block text-xs tracking-widest uppercase text-navy/60 mb-1.5">
-                      {t('rsvp_guest_email')} {i + 1}
+                      {t('rsvp_guest_email')} {i + 1} <span className="text-blue-accent" aria-label={t('rsvp_required')}>*</span>
                     </label>
                     <input
                       id={`guest-email-${i}`}
                       type="email"
+                      required
+                      aria-required="true"
                       value={form.guestEmails[i] || ''}
                       onChange={e => handleGuestEmail(i, e.target.value)}
                       placeholder="email@beispiel.de"
@@ -376,7 +380,7 @@ export default function RSVP() {
 
           <button
             type="submit"
-            disabled={status === 'submitting' || !form.name || !form.email || !form.attending || (form.bringingCake && !form.cakeType.trim())}
+            disabled={status === 'submitting' || !form.name || !form.email || !form.attending || (form.bringingCake && !form.cakeType.trim()) || form.guestNames.some((n, i) => !n.trim() || !(form.guestEmails[i] || '').trim())}
             className="w-full bg-navy text-cream py-4 text-sm tracking-widest uppercase hover:bg-navy/80 transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-accent disabled:opacity-40 disabled:cursor-not-allowed"
           >
             {status === 'submitting' ? t('rsvp_submitting') : t('rsvp_submit')}
