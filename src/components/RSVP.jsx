@@ -292,7 +292,7 @@ export default function RSVP() {
 
           {/* Cake counter — always visible when attending */}
           {form.attending === 'yes' && (() => {
-            const CAKES_NEEDED = 18
+            const CAKES_NEEDED = 13
             const committed = cakeCount ?? 0
             const remaining = Math.max(0, CAKES_NEEDED - committed - (form.bringingCake ? 1 : 0))
             const allCovered = committed >= CAKES_NEEDED
@@ -319,7 +319,7 @@ export default function RSVP() {
                   <>
                     <p className="text-2xl font-display text-navy mb-3">
                       <span className="font-semibold">{remaining}</span>{' '}
-                      <span className="text-navy/60 text-base">{t('rsvp_cake_of_18')}</span>
+                      <span className="text-navy/60 text-base">{t('rsvp_cake_of_total')}</span>
                     </p>
                     <button
                       type="button"
@@ -425,7 +425,7 @@ export default function RSVP() {
                 </div>
               ) : (
                 <>
-                  {cakeList.length >= 18 && (
+                  {cakeList.length >= 13 && (
                     <p className="text-xs tracking-widest uppercase text-blue-accent mb-4 text-center">{t('rsvp_cake_modal_full')}</p>
                   )}
                   <p className="text-xs tracking-widest uppercase text-navy/50 mb-3">{t('rsvp_cake_modal_so_far')}</p>

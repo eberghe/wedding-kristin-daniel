@@ -16,7 +16,6 @@ const HOTELS = [
   { cat: 'hotel',    name: 'Center Hotel Drive In',         address: 'Industriestraße 19, 96114 Hirschaid',               url: 'https://hotelhirschaid.de',           phone: '09543 8260',           distance: 12 },
   { cat: 'hotel',    name: 'Hotel Göller',                  address: 'Nürnberger Straße 96–100, 96114 Hirschaid',         url: 'http://www.hotel-goeller.de/de',      phone: '09543 8240',           distance: 12 },
   { cat: 'gasthaus', name: 'Landgasthof Schrüfer',          address: 'Hauptstraße 27, 91361 Pinzberg',                    url: 'http://www.landgasthof-schruefer.de/', phone: '09191 70970',         distance: 15 },
-  { cat: 'hotel',    name: 'Hotel Schuberths am Schloss',   address: 'Schloßstraße 18, 96155 Buttenheim',                 url: 'http://www.hotel-buttenheim.de/',     phone: '0179 5557249',         distance: null },
   { cat: 'hotel',    name: 'Arivo Aparthotel',              address: 'Bayreuther Straße 1, 91301 Forchheim',                                                                                          distance: null },
 ]
 
@@ -76,6 +75,11 @@ export function Hotels() {
           </h2>
           <FloralDivider className="mx-auto mt-4" color="#5C7A5C" />
           <p className="text-navy/60 text-base mt-4 max-w-md mx-auto">{t('hotels_intro')}</p>
+        </div>
+
+        {/* Castle rooms highlight */}
+        <div className="mb-10 border border-navy/15 bg-navy/[0.07] px-6 py-5 max-w-2xl mx-auto text-center">
+          <p className="text-sm text-navy/80 leading-relaxed">{t('hotels_castle')}</p>
         </div>
 
         {/* Filter tabs */}
@@ -154,11 +158,6 @@ export function Hotels() {
             </button>
           </div>
         )}
-
-        {/* Castle rooms highlight */}
-        <div className="mt-10 border border-blue-accent/25 bg-blue-accent/5 px-6 py-4 max-w-xl mx-auto text-center">
-          <p className="text-sm text-navy/75 leading-relaxed">{t('hotels_castle')}</p>
-        </div>
 
         {/* Note */}
         <p className="text-center text-navy/45 text-xs leading-relaxed mt-6 max-w-lg mx-auto">
