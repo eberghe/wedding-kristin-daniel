@@ -71,7 +71,7 @@ function Stats({ data, t }) {
     { label: t('admin_confirmed'), value: confirmed },
     { label: t('admin_declined'), value: declined },
     { label: t('admin_total_guests'), value: totalGuests },
-    { label: 'Kuchen zugesagt', value: `${cakesCommitted} / 13` },
+    { label: 'Kuchen zugesagt', value: `${cakesCommitted} / 14` },
   ]
 
   return (

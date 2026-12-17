@@ -6,7 +6,7 @@ import PhotoSlot from './PhotoSlot'
 
 const HOTELS = [
   // Hotels — sorted by distance
-  { cat: 'hotel',    name: 'The Niu Hop',                   address: 'Bahnhofplatz 10, 91301 Forchheim',                  url: 'https://www.novum-hotels.com/hotel-hop-forchheim',    distance: 5, badge: { de: 'Größtes Hotel im Landkreis', en: 'Largest hotel in the district' } },
+  { cat: 'hotel',    name: 'The Niu Hop',                   address: 'Bahnhofplatz 10, 91301 Forchheim',                  url: 'https://www.ihg.com/holiday-inn-the-niu/hotels/de/de/forchheim/xhihf/hoteldetail', distance: 5, badge: { de: 'Größtes Hotel im Landkreis', en: 'Largest hotel in the district' } },
   { cat: 'gasthaus', name: 'Brauerei Gasthof Pfister',      address: 'Eggerbachstraße 22, 91330 Eggolsheim',              url: 'http://www.gasthof-pfister.de/',      phone: '09545 94260',          distance: 6  },
   { cat: 'hotel',    name: 'Hotel Franken',                  address: 'Ziegeleistraße 17, 91301 Forchheim',                url: 'http://www.hotelfranken.de/',         phone: '09191 6240',           distance: 7  },
   { cat: 'hotel',    name: 'Landhotel Schloss Buttenheim',  address: 'Schloßstraße 16, 96155 Buttenheim',                 url: 'http://www.landhotel-buttenheim.de/', phone: '09545 94470',          distance: 8  },
@@ -78,9 +78,12 @@ export function Hotels() {
         </div>
 
         {/* Castle rooms highlight */}
-        <div className="mb-10 border border-navy/15 bg-navy/[0.07] px-6 py-5 max-w-2xl mx-auto text-center">
-          <p className="text-sm text-navy/80 leading-relaxed">{t('hotels_castle')}</p>
-        </div>
+        <article className="mb-12 mx-auto max-w-sm aspect-square border-2 border-navy/25 bg-navy/[0.08] shadow-sm p-8 flex flex-col items-center justify-center gap-4 text-center">
+          <p className="text-[10px] tracking-widest uppercase text-blue-accent">{t('hotels_castle_badge')}</p>
+          <h3 className="font-script text-4xl text-navy leading-tight">{t('hotels_castle_title')}</h3>
+          <FloralSmall className="mx-auto" color="#5C7A5C" />
+          <p className="text-base text-navy/80 leading-relaxed">{t('hotels_castle')}</p>
+        </article>
 
         {/* Filter tabs */}
         <div className="flex justify-center gap-2 mb-8" role="group" aria-label="Filter">
